@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skyvault — Weather</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="wrap">
+
+        <div class="search-row">
+            <input class="search-input" id="q" type="text" placeholder="Search city…" autocomplete="off">
+            <button class="search-btn" onclick="go()">Search</button>
+        </div>
+
+        <div class="unit-row">
+            <button class="unit-btn on" id="btnC" onclick="setUnit('C')">°C</button>
+            <button class="unit-btn" id="btnF" onclick="setUnit('F')">°F</button>
+        </div>
+
+        <div id="out">
+            <div class="state-msg">
+                <div class="big">🌍</div>
+                <p>Enter a city name<br>to check the weather</p>
+            </div>
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+
+</html>
